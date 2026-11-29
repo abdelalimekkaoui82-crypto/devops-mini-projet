@@ -6,7 +6,7 @@
 ## 🔗 Lien du Dépôt
 - [Cliquez ici pour voir le dépôt](https://github.com/abdelalimekkaoui82-crypto/devops-mini-projet)
 
-## 📸 Preuves de Fonctionnement
+##  Preuves de Fonctionnement
 Les preuves (Captures d'écran) sont disponibles dans le rapport déposé sur la plateforme Elearn. Vous pouvez également consulter les résultats directement sur ce dépôt :
 - **Succès du Pipeline :** Onglet **Actions** (Les 3 étapes Build, Test et Deploy sont au vert).
 - **Publication de l'image Docker :** Onglet **Packages** (L'image a été publiée avec succès sur le GitHub Container Registry).
