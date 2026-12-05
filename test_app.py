@@ -1,4 +1,4 @@
-from app import app, ecrire_contacts
+   from app import app, ecrire_contacts
 
 
 def test_page_accueil_lit_csv(tmp_path):
@@ -72,4 +72,3 @@ def test_supprimer_contact_met_a_jour_csv(tmp_path):
         res = client.post("/supprimer/1", follow_redirects=True)
         assert res.status_code == 200
         assert b"Benali" not in res.data
-            
