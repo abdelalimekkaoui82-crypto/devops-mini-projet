@@ -1,4 +1,4 @@
-   from app import app, ecrire_contacts
+from app import app, ecrire_contacts
 
 
 def test_page_accueil_lit_csv(tmp_path):
